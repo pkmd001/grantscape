@@ -10,8 +10,7 @@ reviewed*. Runs entirely in the browser — nothing is uploaded.
 
 **Live app:** https://pkmd001.github.io/grantscape/  ·  **Help/About:** [about.html](about.html)
 
-> Companion tool to *[paper title / citation to be added]*.
-
+> Companion tool to *Kuo PC et al. Where Does My Science Fit at NIH? Keyword-Based Mapping of Institute Funding, Study-Section Routing, and Portfolio Momentum.* (under review). The exact analysis, scripts, and tool-validation results for the paper's worked examples are in [`paper/`](paper/).
 ---
 
 ## Why
@@ -86,8 +85,13 @@ about.html                    user guide / help
 CITATION.cff                  citation metadata (GitHub "Cite this repository")
 scripts/pull_concept_landscape.py   generate Concept Landscape CSVs from RePORTER
 data/                         bundled real data + synthetic examples + SOURCES.md
+paper/                        companion-paper analysis, validation & reproducibility
+CHANGELOG.md                  version history
 LICENSE                       MIT
 ```
+
+## Reproducing the companion paper
+The paper's two worked examples (solid-organ transplantation and pancreatic cancer) are reproduced by the scripts in [`paper/`](paper/), with the exact query, local classifiers, retrieval date (2026-12-18), and tool-validation results documented in [`paper/README.md`](paper/README.md). Those scripts search the **title and abstract only** and exclude the RePORTER concept-term field; the general-purpose puller in `scripts/` keeps the concept-term field by design. The difference is deliberate — see the paper's Discussion on query construction and keyword construct validity.
 
 ## Caveats
 RCDC categories overlap and NIH does not budget by category. IC success rates are
